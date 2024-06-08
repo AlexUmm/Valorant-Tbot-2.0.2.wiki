@@ -1,1 +1,0 @@
-![GUI](https://imgur.com/SAKSriy)
